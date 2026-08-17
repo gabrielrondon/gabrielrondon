@@ -1,6 +1,6 @@
 ### Gabriel Rondon
 
-Security and AI advisor to enterprise CISO offices. Founder of [DeFarm](https://defarm.net), agricultural traceability on Stellar. Linux kernel and open source contributor.
+I bring frontier technology into institutions that can't afford to break: banks, insurers, retailers, crypto exchanges, and now the beef supply chain. Founder of [DeFarm](https://defarm.net), agricultural traceability on Stellar. Linux kernel and open source contributor.
 
 #### Linux kernel: 12 commits in mainline
 
