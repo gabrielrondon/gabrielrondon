@@ -14,9 +14,14 @@ Highlights:
 
 plus 9 more cleanups across staging/most and staging/iio, accepted by Greg Kroah-Hartman and Jonathan Cameron.
 
+#### Stellar
+
+Stellar Community Fund Build Award grantee: [DeFarm](https://defarm.net/stellar) runs agricultural traceability on Stellar mainnet, anchoring livestock records with Soroban.
+
+- [stellar-cli #2461](https://github.com/stellar/stellar-cli/pull/2461): JSON parser EOF fix, merged upstream
+
 #### Merged elsewhere
 
 - [Foundry #15665](https://github.com/foundry-rs/foundry/pull/15665): compact trace labels, folded into the trace options consolidation
 - [FediMint](https://github.com/fedimint/fedimint): 3 PRs merged ([#8409](https://github.com/fedimint/fedimint/pull/8409), [#8416](https://github.com/fedimint/fedimint/pull/8416), [#8420](https://github.com/fedimint/fedimint/pull/8420))
-- [Stellar CLI #2461](https://github.com/stellar/stellar-cli/pull/2461): JSON parser EOF fix
 - [Rig #1582](https://github.com/0xPlaygrounds/rig/pull/1582): OpenAI stream failure capture, released in rig-core 0.34.1
