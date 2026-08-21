@@ -6,9 +6,9 @@ I bring frontier technology into institutions that can't afford to break: banks,
 
 <p>
   <a href="https://gabrielrondon.github.io/gabrielrondon/ftt17/"><img src="assets/french-tech.svg" height="90" alt="La French Tech" title="French Tech Ticket, Season 2 laureate (2017): the story"></a>
-  <a href="https://presse.economie.gouv.fr/wp-content/uploads/2020/12/f1b3192eb719b96fd0f4ae89e0c97476.pdf"><img src="assets/bpifrance.svg" height="90" alt="Bpifrance" title="French Tech Ticket grant, in partnership with Bpifrance (2017)"></a>
-  <a href="https://communityfund.stellar.org/project/defarm-tuy"><img src="assets/stellar.svg" height="90" alt="Stellar" title="Stellar Community Fund Build Award (DeFarm)"></a>
-  <a href="https://www.pantheonsorbonne.fr/"><img src="assets/paris1.svg" height="90" alt="Université Paris 1 Panthéon-Sorbonne" title="M.Sc. Innovation &amp; Technology Management (2016)"></a>
+  <a href="https://gabrielrondon.github.io/gabrielrondon/bpifrance/"><img src="assets/bpifrance.svg" height="90" alt="Bpifrance" title="French Tech Ticket grant, contracted and paid via Bpifrance: the story"></a>
+  <a href="https://gabrielrondon.github.io/gabrielrondon/stellar/"><img src="assets/stellar.svg" height="90" alt="Stellar" title="Stellar Community Fund Build Award (DeFarm): the story"></a>
+  <a href="https://gabrielrondon.github.io/gabrielrondon/sorbonne/"><img src="assets/paris1.svg" height="90" alt="Université Paris 1 Panthéon-Sorbonne" title="M.Sc. Innovation &amp; Technology Management (2016): the story"></a>
 </p>
 
 - **French Tech Ticket**, Season 2 laureate (2017): WiseReader, one of 70 startups selected from 2,700 applications to the French government program, run in partnership with Bpifrance and Business France; incubated at Paris&amp;Co Le Cargo. [Official press kit, economie.gouv.fr](https://presse.economie.gouv.fr/wp-content/uploads/2020/12/f1b3192eb719b96fd0f4ae89e0c97476.pdf) ([archived](https://web.archive.org/web/20260821152842/https://presse.economie.gouv.fr/wp-content/uploads/2020/12/f1b3192eb719b96fd0f4ae89e0c97476.pdf))
