@@ -5,7 +5,7 @@ I bring frontier technology into institutions that can't afford to break: banks,
 #### Recognition
 
 <p>
-  <a href="https://presse.economie.gouv.fr/wp-content/uploads/2020/12/f1b3192eb719b96fd0f4ae89e0c97476.pdf"><img src="assets/french-tech.svg" height="90" alt="La French Tech" title="French Tech Ticket, Season 2 laureate (2017)"></a>
+  <a href="https://gabrielrondon.github.io/gabrielrondon/ftt17/"><img src="assets/french-tech.svg" height="90" alt="La French Tech" title="French Tech Ticket, Season 2 laureate (2017): the story"></a>
   <a href="https://presse.economie.gouv.fr/wp-content/uploads/2020/12/f1b3192eb719b96fd0f4ae89e0c97476.pdf"><img src="assets/bpifrance.svg" height="90" alt="Bpifrance" title="French Tech Ticket grant, in partnership with Bpifrance (2017)"></a>
   <a href="https://communityfund.stellar.org/project/defarm-tuy"><img src="assets/stellar.svg" height="90" alt="Stellar" title="Stellar Community Fund Build Award (DeFarm)"></a>
   <a href="https://www.pantheonsorbonne.fr/"><img src="assets/paris1.svg" height="90" alt="Université Paris 1 Panthéon-Sorbonne" title="M.Sc. Innovation &amp; Technology Management (2016)"></a>
