@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stellar Community Fund</title>
+<meta name="description" content="Four submissions, two awards, one mainnet: DeFarm on Stellar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #f4efe6;
+    --ink-dim: rgba(244, 239, 230, 0.62);
+    --gold: #e9b84f;
+    --rail: rgba(244, 239, 230, 0.35);
+    --draw: 7.2s;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    background: var(--hue, #1c2a68);
+    color: var(--ink);
+    font-family: "Instrument Sans", system-ui, sans-serif;
+    line-height: 1.5;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    transition: background 0.7s ease;
+    overflow-x: hidden;
+  }
+  /* poster grain over the flat hue */
+  body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.08;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  .story {
+    width: min(36rem, 100%);
+    padding: clamp(2.5rem, 7vh, 5rem) 1.5rem 3rem;
+  }
+
+  .eyebrow, h1, .lede {
+    opacity: 0;
+    filter: blur(10px);
+    transform: translateY(14px);
+    animation: focus 0.9s ease forwards;
+  }
+  h1 { animation-delay: 0.15s; }
+  .lede { animation-delay: 0.35s; }
+  @keyframes focus { to { opacity: 1; filter: blur(0); transform: none; } }
+
+  .eyebrow {
+    font-size: 0.7rem;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--ink-dim);
+  }
+  h1 {
+    font-family: "Syne", sans-serif;
+    font-weight: 800;
+    font-size: clamp(2.1rem, 7vw, 3.1rem);
+    line-height: 1.05;
+    letter-spacing: -0.01em;
+    margin: 0.5rem 0 0.4rem;
+  }
+  .lede {
+    color: var(--ink-dim);
+    font-size: 1rem;
+    margin-bottom: clamp(2rem, 5vh, 3rem);
+  }
+
+  .timeline { position: relative; padding-left: 2.1rem; }
+  .rail {
+    position: absolute;
+    left: 0.55rem;
+    top: 0.4rem;
+    bottom: 0.4rem;
+    width: 2px;
+    background: var(--rail);
+    transform-origin: top;
+    transform: scaleY(0);
+    animation: draw var(--draw) linear 0.6s forwards;
+  }
+  @keyframes draw { to { transform: scaleY(1); } }
+
+  /* the comet: a glowing tip that travels down as the rail draws */
+  .comet {
+    position: absolute;
+    left: calc(0.55rem - 3px);
+    top: 0.4rem;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--gold);
+    box-shadow: 0 0 10px 2px var(--gold), 0 0 26px 6px rgba(233, 184, 79, 0.4);
+    animation:
+      travel var(--draw) linear 0.6s forwards,
+      burnout 0.8s ease calc(var(--draw) + 0.6s) forwards;
+  }
+  @keyframes travel { from { top: 0.4rem; } to { top: calc(100% - 0.6rem); } }
+  @keyframes burnout { to { opacity: 0; transform: scale(2.4); } }
+
+  .node {
+    position: relative;
+    padding-bottom: clamp(1.6rem, 4vh, 2.4rem);
+    opacity: 0;
+    transform: translateY(12px);
+    animation: rise 0.7s ease var(--d, 0s) forwards;
+  }
+  .node:last-child { padding-bottom: 0; }
+  @keyframes rise { to { opacity: 1; transform: none; } }
+  .timeline .node:nth-child(3) { --d: 0.8s; }
+  .timeline .node:nth-child(4) { --d: 2.3s; }
+  .timeline .node:nth-child(5) { --d: 3.8s; }
+  .timeline .node:nth-child(6) { --d: 5.3s; }
+  .timeline .node:nth-child(7) { --d: 6.8s; }
+
+  .dot {
+    position: absolute;
+    left: -2.1rem;
+    top: 0.32rem;
+    width: 1.1rem;
+    height: 1.1rem;
+    border-radius: 50%;
+    border: 2px solid var(--ink);
+    background: var(--hue, #1c2a68);
+    transition: background 0.7s ease;
+    transform: scale(0);
+    animation: pop 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) calc(var(--d, 0s) + 0.1s) forwards;
+  }
+  @keyframes pop { to { transform: scale(1); } }
+  .node.win .dot { background: var(--gold); border-color: var(--gold); }
+  /* win nodes ping a ring when the comet ignites them */
+  .node.win .dot::after {
+    content: "";
+    position: absolute;
+    inset: -3px;
+    border-radius: 50%;
+    border: 2px solid var(--gold);
+    opacity: 0;
+    animation: ping 1.1s ease-out calc(var(--d, 0s) + 0.45s) forwards;
+  }
+  @keyframes ping {
+    0% { opacity: 0.9; transform: scale(0.6); }
+    100% { opacity: 0; transform: scale(2.8); }
+  }
+
+  .when {
+    font-family: "Syne", sans-serif;
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .what {
+    font-family: "Syne", sans-serif;
+    font-weight: 700;
+    font-size: 1.25rem;
+    margin: 0.1rem 0 0.3rem;
+  }
+  .node p { color: var(--ink); font-size: 0.98rem; max-width: 32rem; }
+  .node p .quiet { color: var(--ink-dim); }
+  a { color: inherit; text-decoration-color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+  a:hover { color: var(--gold); }
+  a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 2px; }
+
+  .proof {
+    display: inline-block;
+    margin-top: 0.55rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    border: 1.5px solid var(--rail);
+    border-radius: 999px;
+    padding: 0.3rem 0.85rem;
+    text-decoration: none;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+  }
+  .proof .arrow { display: inline-block; transition: transform 0.2s ease; }
+  .proof:hover { border-color: var(--gold); transform: translateY(-1px); }
+  .proof:hover .arrow { transform: translate(2px, -2px); }
+
+  footer {
+    margin-top: clamp(2.5rem, 6vh, 4rem);
+    padding-top: 1rem;
+    border-top: 1px solid var(--rail);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    font-size: 0.8rem;
+    color: var(--ink-dim);
+    opacity: 0;
+    animation: rise 0.7s ease 7.9s forwards;
+  }
+  footer a { text-decoration-color: var(--rail); }
+  .hue-btn {
+    all: unset;
+    cursor: pointer;
+    font: inherit;
+    color: var(--ink-dim);
+    border-bottom: 1px dashed var(--rail);
+  }
+  .hue-btn:hover { color: var(--gold); }
+  .hue-btn:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+  /* click anywhere: jump to the finished frame */
+  .done .rail, .done .node, .done .dot, .done footer,
+  .done .eyebrow, .done h1, .done .lede, .done .node.win .dot::after {
+    animation-duration: 0.01s;
+    animation-delay: 0s;
+  }
+  .done .comet { display: none; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .eyebrow, h1, .lede, .rail, .node, .dot, footer {
+      animation: none;
+      opacity: 1;
+      transform: none;
+      filter: none;
+    }
+    .comet, .node.win .dot::after { display: none; }
+  }
+</style>
+</head>
+<body>
+<main class="story">
+  <p class="eyebrow">A story link</p>
+  <h1>Stellar Community Fund</h1>
+  <p class="lede">Four submissions, two awards, one mainnet: DeFarm on Stellar, in five points.</p>
+
+  <div class="timeline">
+    <div class="rail" aria-hidden="true"></div>
+    <div class="comet" aria-hidden="true"></div>
+
+    <section class="node">
+      <div class="dot" aria-hidden="true"></div>
+      <p class="when">The bet</p>
+      <h2 class="what">Records nobody can quietly edit</h2>
+      <p>Cattle move, records change, paper burns. DeFarm's bet: anchor Brazilian livestock traceability on Stellar, where history cannot be rewritten.</p>
+    </section>
+    <section class="node win">
+      <div class="dot" aria-hidden="true"></div>
+      <p class="when">SCF Kickstart #10</p>
+      <h2 class="what">A first yes</h2>
+      <p>DeFarm Explorer wins a Kickstart Award from the Stellar Community Fund: small money, big signal that the idea deserved a larger one.</p>
+    </section>
+    <section class="node">
+      <div class="dot" aria-hidden="true"></div>
+      <p class="when">SCF #35 · #36 · #39</p>
+      <h2 class="what">Three no's</h2>
+      <p>Three Build Award submissions, three community votes, three times not awarded. Each rejection is public, and each one tightens the scope. It is all still on the page.</p>
+    </section>
+    <section class="node win">
+      <div class="dot" aria-hidden="true"></div>
+      <p class="when">SCF #40</p>
+      <h2 class="what">The Build Award</h2>
+      <p>Fourth submission: a $90K Build Award by community vote, delivered in audited tranches against milestones.</p>
+      <a class="proof" href="https://communityfund.stellar.org/project/defarm-tuy">Project page, all five submissions <span class="arrow">↗</span></a>
+    </section>
+    <section class="node">
+      <div class="dot" aria-hidden="true"></div>
+      <p class="when">Mainnet</p>
+      <h2 class="what">Live, and giving back</h2>
+      <p>Certificates anchored on Stellar mainnet via Soroban, in production in Brazil and Uruguay, plus a patch merged upstream in stellar-cli along the way.</p>
+      <a class="proof" href="https://defarm.net/i/DFID-DEFARM-BR-2026-008022-371e82">A live certificate <span class="arrow">↗</span></a>
+      <a class="proof" href="https://github.com/stellar/stellar-cli/pull/2461">stellar-cli #2461 <span class="arrow">↗</span></a>
+    </section>
+  </div>
+
+  <footer>
+    <span>told by <a href="https://github.com/gabrielrondon">gabrielrondon</a></span>
+    <button class="hue-btn" type="button" id="hue">another color</button>
+  </footer>
+</main>
+<script>
+  const hues = ["#1c2a68", "#701d2b", "#123f38", "#3a2a63", "#0f3a5d"];
+  let i = Math.floor(Math.random() * hues.length);
+  const setHue = () => document.body.style.setProperty("--hue", hues[i]);
+  setHue();
+  document.getElementById("hue").addEventListener("click", (e) => {
+    e.stopPropagation();
+    i = (i + 1) % hues.length;
+    setHue();
+  });
+  document.body.addEventListener("click", (e) => {
+    if (e.target.closest("a, button")) return;
+    document.body.classList.add("done");
+  });
+</script>
+</body>
+</html>
