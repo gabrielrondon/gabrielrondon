@@ -1,6 +1,6 @@
 ### Gabriel Rondon
 
-I bring frontier technology into institutions that can't afford to break: banks, insurers, retailers, crypto exchanges, and now the beef supply chain. Founder of [DeFarm](https://defarm.net), agricultural traceability on Stellar. Linux kernel and open source contributor.
+I bring frontier technology into institutions that can't afford to break: banks, insurers, retailers, crypto exchanges, and now the beef supply chain. Founder of [DeFarm](https://defarm.net), agricultural traceability on Stellar, and of [Tuturama](https://tuturama.com), an AI-native software factory in Estonia (open repos at [github.com/tuturama](https://github.com/tuturama)). Linux kernel and open source contributor.
 
 #### Recognition
 
@@ -32,6 +32,12 @@ plus 9 more cleanups across staging/most and staging/iio, accepted by Greg Kroah
 Stellar Community Fund Build Award grantee: [DeFarm](https://defarm.net/stellar) runs agricultural traceability on Stellar mainnet, anchoring livestock records with Soroban.
 
 - [stellar-cli #2461](https://github.com/stellar/stellar-cli/pull/2461): JSON parser EOF fix, merged upstream
+
+#### Security for AI agents
+
+- [tuturama/agent-security](https://github.com/tuturama/agent-security): skills that audit and harden agents. SSRF gate audit with 40 test vectors, threat model for agentic spend, MCP visibility audit, signed audit log with a runnable verifier. MIT.
+- [gstack #2811](https://github.com/garrytan/gstack/pull/2811): block the whole IPv4 link-local range in the browse daemon's navigation gate (open)
+- [x402-mcp-stellar #3](https://github.com/jamesbachini/x402-mcp-stellar/issues/3): threat model for agentic spend and a phased hardening proposal
 
 #### Merged elsewhere
 
