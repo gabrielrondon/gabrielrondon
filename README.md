@@ -15,9 +15,9 @@ I bring frontier technology into institutions that can't afford to break: banks,
 - **Stellar Community Fund**, Build Award: DeFarm. [Project page](https://communityfund.stellar.org/project/defarm-tuy)
 - **Université Paris 1 Panthéon-Sorbonne**: M.Sc. Innovation & Technology Management (2016)
 
-#### Linux kernel: 12 commits in mainline
+#### Linux kernel: 17 commits in mainline
 
-Full list: [torvalds/linux author view](https://github.com/torvalds/linux/commits/master/?author=gabrielrondon&since=2026-03-01&until=2026-09-01) · [git.kernel.org](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/log/?qt=author&q=Gabriel+Rondon)
+Full list: [torvalds/linux author view](https://github.com/torvalds/linux/commits/master/?author=gabrielrondon&since=2026-03-01) · [git.kernel.org](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/log/?qt=author&q=Gabriel+Rondon)
 
 Highlights:
 
@@ -25,7 +25,7 @@ Highlights:
 - [`7328d444c19e`](https://github.com/torvalds/linux/commit/7328d444c19eb31a2b6033969ff4fd170309326c) iio: adc: ti-ads8688: use read_avail for available attributes
 - [`7198b881fb00`](https://github.com/torvalds/linux/commit/7198b881fb00526f6e1125bba0a24e7dc8d95a90) iio: accel: bmc150: use sysfs_emit() in show functions
 
-plus 9 more cleanups across staging/most and staging/iio, accepted by Greg Kroah-Hartman and Jonathan Cameron.
+plus 14 more patches across staging/most, staging/iio and iio, accepted by Greg Kroah-Hartman and Jonathan Cameron.
 
 #### Stellar
 
